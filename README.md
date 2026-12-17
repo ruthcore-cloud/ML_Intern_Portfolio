@@ -19,7 +19,7 @@ During my virtual AI/ML internship with **Qskill** (SR INDIA), I worked on pract
 ## Project Structure
 
 ```text
-intern/
+ML_Intern_Portfolio/
 ├── .gitignore               # Ignored cache and local environment files
 ├── README.md                # Internship overview, setup guide, and credentials
 ├── SMSSpamCollection        # Labeled SMS dataset (ham vs. spam)
@@ -57,5 +57,5 @@ Certificate of Completion: Issued February 13, 2026 for active participation in 
 
 Letter of Recommendation: Issued February 13, 2026 by Qskill / SR INDIA — available in qskill_LOR.pdf or via Google Drive.
 
-##License
+## License
 This project is licensed under the MIT License.
