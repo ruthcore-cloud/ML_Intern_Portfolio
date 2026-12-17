@@ -31,25 +31,31 @@ intern/
 └── spammail.py              # SMS / message spam classification script
 ```
 
-Quick Start
-Clone the repository:
+## Quick Start
 
-Bash
-git clone https://github.com/ruthcore-cloud/intern.git
-cd intern
-Install dependencies:
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/ruthcore-cloud/ML_Intern_Portfolio.git
+   cd ML_Intern_Portfolio
+   ```  
+2. **Install dependencies:**
 
-Bash
+```Bash
 pip install -r requirements.txt
-Run the scripts:
 
-Bash
+```
+3. **Run the scripts:**
+
+```Bash
 python irisflower.py
 python spammail.py
-Credentials
+```
+
+## Credentials
+
 Certificate of Completion: Issued February 13, 2026 for active participation in the Qskill AI/ML Virtual Internship (10 Jan 2026 – 10 Feb 2026) — available in intern_certification.pdf or via Google Drive.
 
 Letter of Recommendation: Issued February 13, 2026 by Qskill / SR INDIA — available in qskill_LOR.pdf or via Google Drive.
 
-License
+##License
 This project is licensed under the MIT License.
